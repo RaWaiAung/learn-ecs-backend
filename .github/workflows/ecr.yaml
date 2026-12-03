@@ -60,7 +60,6 @@ jobs:
                   | jq -r '.value')
 
                   export TOKEN
-
                   python3 -c '
                   import os, json, base64
 
